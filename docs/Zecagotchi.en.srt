@@ -1,0 +1,211 @@
+1
+00:00:00,230 --> 00:00:02,964
+One of these tickets costs ten times too
+much.
+
+2
+00:00:02,964 --> 00:00:03,915
+Can you spot it?
+
+3
+00:00:04,870 --> 00:00:07,227
+Meet Pip, my little island detective.
+
+4
+00:00:07,227 --> 00:00:09,265
+He’s got a weakness for oranges.
+
+5
+00:00:10,110 --> 00:00:14,803
+In Zecagotchi, the daily case teaches you to
+check a Zcash payment request.
+
+6
+00:00:15,360 --> 00:00:17,256
+Look at ticket one. Same code.
+
+7
+00:00:17,256 --> 00:00:20,480
+But that missing zero makes it ten times the
+price.
+
+8
+00:00:20,920 --> 00:00:24,632
+Ticket three? Right amount. Wrong memo. It
+ends in five.
+
+9
+00:00:25,050 --> 00:00:26,344
+So I pick ticket two.
+
+10
+00:00:26,344 --> 00:00:29,487
+Both fields match, and Pip earns his
+Midnight coat.
+
+11
+00:00:30,010 --> 00:00:31,654
+I can try it on right away.
+
+12
+00:00:31,654 --> 00:00:34,575
+The whole puzzle is safe to play. No coins
+move.
+
+13
+00:00:35,720 --> 00:00:39,539
+Now let’s make that exact request on the
+Zcash test network.
+
+14
+00:00:39,780 --> 00:00:45,346
+I enter a practice address, the amount in
+test coins, and the same memo. PIP-304.
+
+15
+00:00:45,780 --> 00:00:51,348
+Create turns those details into a ZIP 321
+payment link, and a QR code.
+
+16
+00:00:51,800 --> 00:00:53,700
+I drop the code back into Check.
+
+17
+00:00:53,700 --> 00:00:57,560
+There’s the recipient, the amount, and the
+memo, decoded locally.
+
+18
+00:00:57,840 --> 00:01:00,554
+Anyone with this code can read those
+details.
+
+19
+00:01:00,554 --> 00:01:03,088
+Only a separate wallet can sign a payment.
+
+20
+00:01:03,520 --> 00:01:06,016
+And for a gift, I can pick a greeting from
+Puff.
+
+21
+00:01:06,920 --> 00:01:08,973
+Back on Shell Beach, Mango’s hungry.
+
+22
+00:01:08,973 --> 00:01:12,339
+I shake the palm, collect the oranges, and
+bring them back.
+
+23
+00:01:13,860 --> 00:01:16,804
+Or I can catch six shells while dodging sea
+urchins.
+
+24
+00:01:19,430 --> 00:01:22,523
+A win earns an egg. Three taps… and there’s
+Mango!
+
+25
+00:01:23,670 --> 00:01:25,225
+Now he can come home with Pip.
+
+26
+00:01:26,020 --> 00:01:27,686
+Six islands share one path.
+
+27
+00:01:27,686 --> 00:01:31,204
+I can walk straight past Puff’s lighthouse
+to Coral Keys.
+
+28
+00:01:33,860 --> 00:01:35,658
+With Boba, I jump the waves.
+
+29
+00:01:35,658 --> 00:01:37,713
+With Mochi, I watch the flowers.
+
+30
+00:01:37,713 --> 00:01:40,409
+Up in the snow, I steer between the trees.
+
+31
+00:01:41,950 --> 00:01:46,259
+Then there’s a footrace, a run down the
+pier, and a sky full of falling stars.
+
+32
+00:01:48,750 --> 00:01:50,909
+Daily quests earn collectible cards.
+
+33
+00:01:50,909 --> 00:01:53,849
+Three free stories have twelve different
+endings.
+
+34
+00:01:56,890 --> 00:02:00,835
+On Android, I can run the same trail, and
+pin Pip to my home screen.
+
+35
+00:02:02,610 --> 00:02:07,416
+I tried a bonus story in the Studio edition
+on Android.
+
+36
+00:02:07,416 --> 00:02:08,989
+It cost 0.001 TAZ.
+
+37
+00:02:09,440 --> 00:02:13,568
+The server checked the amount and the memo
+on the incoming payment.
+
+38
+00:02:13,568 --> 00:02:16,095
+Then it used Overpay to generate a story.
+
+39
+00:02:16,370 --> 00:02:20,487
+On that first run, I had to reconnect the
+order to its receipt by hand.
+
+40
+00:02:20,980 --> 00:02:22,891
+The chapter’s saved on my phone.
+
+41
+00:02:22,891 --> 00:02:24,564
+I can play it again offline.
+
+42
+00:02:25,110 --> 00:02:27,471
+Pip finds a glowing box full of names.
+
+43
+00:02:27,471 --> 00:02:28,839
+Should he peek inside?
+
+44
+00:02:29,720 --> 00:02:30,489
+I cover it up.
+
+45
+00:02:30,489 --> 00:02:33,731
+The neighbors keep their secret, and Pip
+keeps their trust.
+
+46
+00:02:34,860 --> 00:02:37,420
+That’s Zecagotchi. Check the little details.
+
+47
+00:02:37,420 --> 00:02:38,700
+Look after each other.
+

@@ -1,0 +1,6 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="110dp" android:minHeight="110dp"
+    android:minResizeWidth="105dp" android:minResizeHeight="105dp"
+    android:targetCellWidth="2" android:targetCellHeight="2"
+    android:initialLayout="@layout/garden_compact" android:previewLayout="@layout/garden_compact"
+    android:resizeMode="none" android:updatePeriodMillis="1800000" android:widgetCategory="home_screen"/>

@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Solagotchi" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FFFAEE</item>
+        <item name="android:colorAccent">#5C3A86</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

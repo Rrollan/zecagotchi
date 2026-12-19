@@ -1,0 +1,27 @@
+<Rive version="1" kind="fragment">
+    <Artboard viewModelId="0:40" viewModelInstanceId="0:41" defaultStateMachineId="0:7" clip="true" width="256" height="256" styleId="0:5" name="Pip • Tide" id="0:2">
+        <LayoutComponentStyle name="Artboard Style" id="0:5"/>
+        <LayoutComponent width="256" height="256" styleId="0:11" name="Stage" id="0:10">
+            <LayoutComponentStyle layoutWidthScaleType="1" layoutHeightScaleType="1" widthUnitsValue="3" heightUnitsValue="3" name="Layout Style" id="0:11"/>
+            <ScriptedLayout scriptAssetId="0:80" name="Pip" id="0:12"/>
+        </LayoutComponent>
+        <StateMachine name="Tide" id="0:7">
+            <StateMachineLayer name="Play" id="0:8">
+                <AnyState x="200" y="-120" id="0:85"/>
+                <ExitState x="400" y="-120" id="0:86"/>
+                <EntryState id="0:87"><StateTransition stateToId="0:88"/></EntryState>
+                <AnimationState x="200" animationId="0:89" id="0:88"/>
+            </StateMachineLayer>
+        </StateMachine>
+        <LinearAnimation duration="480" name="Breeze" id="0:89"/>
+    </Artboard>
+    <ScriptAsset file="tide.luau" name="tide" id="0:80"/>
+    <ViewModel defaultInstanceId="0:41" name="Tide" id="0:40">
+        <ViewModelPropertyNumber name="item" id="0:45"/>
+        <ViewModelPropertyNumber name="phase" id="0:46"/>
+        <ViewModelInstance exports="true" name="Default" id="0:41">
+            <ViewModelInstanceNumber propertyValue="0" viewModelPropertyId="0:45"/>
+            <ViewModelInstanceNumber propertyValue="0" viewModelPropertyId="0:46"/>
+        </ViewModelInstance>
+    </ViewModel>
+</Rive>

@@ -1,0 +1,31 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_bg" android:clipToOutline="true">
+    <ImageView android:id="@+id/scenery" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scaleType="centerCrop" android:src="@drawable/widget_bg" android:contentDescription="@null"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal">
+    <LinearLayout android:layout_width="0dp" android:layout_weight="1.06" android:layout_height="match_parent"
+        android:paddingStart="14dp" android:paddingEnd="9dp" android:paddingTop="9dp" android:paddingBottom="8dp"
+        android:orientation="vertical" android:gravity="center_vertical">
+        <TextView android:id="@+id/value" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Zecagotchi" android:textColor="#FFFFFF" android:textSize="22sp" android:maxLines="1"
+            android:includeFontPadding="false" android:ellipsize="end" android:fontFamily="@font/nunito" android:fontVariationSettings="'wght' 880"
+            android:textStyle="bold" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10dp"
+            android:autoSizeMaxTextSize="23sp" android:autoSizeStepGranularity="1sp" android:layout_marginTop="1dp"/>
+        <TextView android:id="@+id/time" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Island friends" android:textColor="#FFEF99" android:textSize="12sp" android:maxLines="1"
+            android:includeFontPadding="false" android:ellipsize="end" android:fontFamily="@font/nunito" android:fontVariationSettings="'wght' 880"
+            android:textStyle="bold" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="9dp"
+            android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp" />
+        <TextView android:id="@+id/growth" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#FFFFFF" android:textSize="14sp" android:maxLines="1" android:visibility="gone"
+            android:fontFamily="@font/nunito" android:fontVariationSettings="'wght' 880" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10dp"
+            android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="1sp" />
+        <ProgressBar android:id="@+id/progress" style="@android:style/Widget.ProgressBar.Horizontal"
+            android:layout_width="match_parent" android:layout_height="9dp" android:layout_marginTop="6dp" android:visibility="gone"
+            android:progressTint="#FFED54" android:progressBackgroundTint="#668ED4FF" />
+    </LinearLayout>
+    <ImageView android:id="@+id/face" android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+        android:scaleType="centerCrop" android:src="@drawable/pip_morning" android:contentDescription="@null"/>
+    </LinearLayout>
+</FrameLayout>
