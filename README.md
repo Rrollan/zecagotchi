@@ -25,11 +25,15 @@ The [desktop edition](desktop/README.md) includes the pet, six islands, arcade, 
 
 ## 1. Team
 
-**Rrollan** · Zcash adaptation, product, Android, art direction and testnet integration. Primary category at Zcash Build Weekend 2026 — **V · Games & Entertainment**. Additional entry — **Overpay Challenge · Open for Business** using the [Studio testnet lab](docs/TESTNET.md).
+**Rrollan** · Game design, art direction, Android development and Zcash testnet integration.
 
-This is a fork of [Solagotchi](https://github.com/Rrollan/solagotchi-seeker/tree/98f364b613100fe81f04de233dac29535c3123a6). The original project included contributions from Ruslan. Pip’s animation, the pet, two arcade games, wardrobe, packs, widget system and parts of the Android shell predate this event.
+**Zcash Build Weekend 2026** · **V · Games & Entertainment** · [Overpay Challenge · Open for Business](docs/TESTNET.md)
 
-Built for this event — Zcash requests, ticket game, branching stories, local story checkout, testnet receipt verification, six connected 3D islands, island games, three hatchable companions, three more island friends, Zcash art and the new Android and desktop flows. Rrollan set the game direction, chose the design and defined the user flows. Codex generated substantial portions of the Kotlin adaptation, Python checkout, asset tooling and tests. Generated references and Dreamina models provided the terrain. The new companions are original articulated models built with the [asset scripts](docs/ISLAND.md). The 3D medal is part of Pip’s moving mesh. The [Nunito license](docs/Nunito-OFL.txt) is included.
+I built the six-island adventure and the daily ticket puzzle for this event. The puzzle uses the same Zcash payment request parser as the QR reader on Android and desktop. The Studio edition verifies a testnet payment before requesting a bonus story from Overpay.
+
+Zecagotchi builds on the [Android virtual pet game](https://github.com/Rrollan/solagotchi-seeker/tree/98f364b613100fe81f04de233dac29535c3123a6/app/src/main/java/com/solagotchi) developed before Build Weekend with contributions from Ruslan.
+
+Codex generated substantial portions of the Kotlin code, Python checkout, asset tools and tests. The terrain uses generated references and Dreamina models. The [asset scripts](docs/ISLAND.md) build the articulated companions. See the [Nunito license](docs/Nunito-OFL.txt).
 
 ## 2. Project Description
 
@@ -123,8 +127,10 @@ adb install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
 adb shell am instrument -w -e class com.solagotchi.IslandStageTest,com.solagotchi.ZecDeviceTest,com.solagotchi.WidgetSurfaceTest,com.solagotchi.DeviceTest#oldQuotesCannotDriveTheIsland,com.solagotchi.DeviceTest#eggAndCompanionSurviveReopening com.zecagotchi.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
-Expected results include exact amount round trips, one correct ticket, no duplicate grant after retries, QR decode on Android and widget rendering. Some inherited JVM tests exercise old, inactive code. The five Android tests include a smoke test that loads all six 3D assets and renders them offscreen. Legacy Solana navigation tests do not describe this build.
+The tests check that amounts survive a round trip, exactly one ticket matches and retries never grant a second reward. The Android tests also check QR decoding, widget layouts and offscreen rendering of the six 3D assets. Use the five device tests listed above for this release. Other navigation tests cover screens outside the game.
 
 ## 7. Project Limitations
 
-This prototype only supports testnet requests. All island games and all free stories work offline. A shielded payment is optional and needs a compatible test wallet. Checkout is a local developer service, with a single-user SQLite database. Studio delivered both a handwritten chapter and [an Overpay-generated story](docs/TESTNET.md#optional-overpay-integration) after separate testnet payments. The first live AI run needed manual order recovery. The corrected creation and recovery paths have offline tests. Replay works after the server stops. No public server or mainnet checkout is configured. Some legacy Solana sources and the Kotlin namespace remain for shared code and regression tests. They are outside the Zcash game flow.
+This prototype only supports testnet requests. All island games and all free stories work offline. A shielded payment is optional and needs a compatible test wallet. Checkout is a local developer service, with a single-user SQLite database. Studio delivered both a handwritten chapter and [an Overpay-generated story](docs/TESTNET.md#optional-overpay-integration) after separate testnet payments. The first live AI run needed manual order recovery. The corrected creation and recovery paths have offline tests. Replay works after the server stops. No public server or mainnet checkout is configured.
+
+The Android project retains its original Kotlin namespace and some wallet code for compatibility and regression tests. The game does not use that code to sign or send payments.
